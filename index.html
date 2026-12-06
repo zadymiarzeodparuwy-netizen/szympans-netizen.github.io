@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#32112c">
+  <meta name="description" content="Chłopaki z Klubu Literackiego — fanowski crossover DDLC i Trailer Park Boys. Poznaj moda bez spoilerów, pobierz pełną paczkę v1.6 i sprawdź instrukcję instalacji.">
+  <meta name="mod-filename" content="Trailer Park Literature Club - MOD.zip">
+  <meta name="mod-size" content="72260027">
+  <meta name="mod-sha256" content="84a620b2a5f377668bd46131b62b5c9e9e7530e4f297d0386fe79b70ea23097d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chłopaki z Klubu Literackiego — Szympans Studio">
+  <meta property="og:description" content="Fanowski mod DDLC x Trailer Park Boys. Pobierz za darmo, przeczytaj instrukcję i opcjonalnie wesprzyj Szympans Studio.">
+  <meta property="og:image" content="assets/asset-04.jpg">
+  <title>Chłopaki z Klubu Literackiego · Szympans</title>
+  <link rel="icon" href="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-01.png">
+  <style>
+    @font-face { font-family: Kalam; src: url(https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-02.woff) format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: Kalam; src: url(https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-03.woff) format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
+    :root { --ink: #35172f; --muted: #765a70; --pink: #e9298c; --pale: #fff5fb; --line: #ead4e3; --scene: url('https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-04.jpg'); --page: 1180px; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 40px; }
+    body { margin: 0; color: var(--ink); background: #35172f; font: 16px/1.65 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; -webkit-font-smoothing: antialiased; }
+    button, input, a { -webkit-tap-highlight-color: transparent; }
+    button, input { font: inherit; }
+    button, a { touch-action: manipulation; }
+    a { color: inherit; text-underline-offset: 4px; }
+    button { cursor: pointer; }
+    button:disabled { cursor: wait; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid #ffba44; outline-offset: 6px; }
+    ::selection { background: #ffc2e4; color: #35172f; }
+    .ambient { position: fixed; inset: 0; z-index: -2; background: var(--scene) center center/cover no-repeat; }
+    .ambient::after { content: ''; position: absolute; inset: 0; background: rgba(37, 12, 36, .44); }
+    .wrap { width: min(var(--page), calc(100% - 96px)); margin-inline: auto; }
+    .skip { position: fixed; top: -90px; left: 20px; z-index: 20; padding: 10px 18px; background: white; color: var(--ink); }
+    .skip:focus { top: 16px; }
+    .masthead { color: #fff; position: relative; overflow: hidden; }
+    .masthead::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(33, 11, 34, .96) 0%, rgba(42, 14, 43, .9) 30%, rgba(42, 14, 43, .62) 49%, rgba(42, 14, 43, .03) 83%), linear-gradient(0deg, #35172f 0%, transparent 35%); }
+    .site-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 28px; border-bottom: 1px solid #ffffff24; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-symbol { display: grid; place-items: center; height: 39px; width: 39px; border: 1px solid #ffffff55; border-radius: 12px 12px 12px 3px; color: #ffacd7; transform: rotate(-6deg); }
+    .brand-symbol svg { width: 23px; height: 23px; }
+    .brand b { display: block; font-size: 15px; letter-spacing: .13em; line-height: 1.4; }
+    .brand small { display: block; color: #dfc5dc; font-size: 12px; letter-spacing: .04em; }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { font-size: 14px; font-weight: 600; text-decoration: none; color: #f7e9f4; }
+    .nav-links a:hover { color: #ffacd7; }
+    .nav-links .nav-download { border: 1px solid #ffffff55; padding: 8px 18px; border-radius: 30px; }
+    .hero { display: grid; grid-template-columns: 1.1fr .9fr; position: relative; min-height: 660px; align-items: center; padding-top: 44px; padding-bottom: 68px; }
+    .eyebrow { display: flex; align-items: center; flex-wrap: wrap; gap: 11px; color: #ffd2e9; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 24px; }
+    .eyebrow .line { width: 27px; height: 1px; background: currentColor; }
+    .version-tag { padding: 3px 8px; border: 1px solid #e8acd164; border-radius: 5px; letter-spacing: .03em; }
+    h1 { font-family: Kalam, cursive; font-weight: 700; font-size: clamp(50px, 5.1vw, 75px); line-height: 1.12; letter-spacing: -.025em; margin: 0 0 20px; }
+    h1 em { font-style: normal; color: #ff91c9; display: inline-block; position: relative; }
+    h1 em::after { content: ''; position: absolute; left: 3px; right: 6px; bottom: 1px; height: 4px; background: #ff91c980; border-radius: 50%; transform: rotate(-2deg); }
+    .english-title { font-size: 13px; letter-spacing: .13em; text-transform: uppercase; color: #d7bbd3; margin: 0 0 24px; }
+    .hero-text { max-width: 470px; font-size: 17px; line-height: 1.75; color: #f1e4ee; margin: 0 0 26px; }
+    .hero-text strong { color: white; font-weight: 600; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 54px; border: 0; border-radius: 11px; padding: 13px 24px; text-decoration: none; font-size: 16px; font-weight: 700; line-height: 1.4; transition: background .2s, transform .2s, box-shadow .2s; }
+    .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .btn-primary { background: #ef348f; color: #fff; box-shadow: 0 5px 0 #a71359, 0 14px 30px #130a1b40; }
+    .btn-primary:hover:not(:disabled) { background: #ff4ba2; transform: translateY(-2px); box-shadow: 0 7px 0 #a71359, 0 17px 30px #130a1b40; }
+    .btn-primary:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 #a71359; }
+    .btn-primary:disabled { opacity: .8; }
+    .btn-quiet { color: #f5dfef; border: 1px solid #ffffff3b; background: #ffffff08; }
+    .btn-quiet:hover { background: #ffffff15; }
+    .hero-meta { margin: 18px 0 0; font-size: 12px; color: #d8bdd3; }
+    .hero-meta span { margin-inline: 8px; opacity: .55; }
+    .hero-note { justify-self: end; align-self: end; width: 235px; color: #fff; text-align: center; font: 400 26px/1.3 Kalam, cursive; transform: rotate(-7deg); margin: 0 0 35px; text-shadow: 0 2px 15px #210c24; }
+    .hero-note span { color: #ffd1e7; }
+    .hero-note svg { display: block; width: 38px; height: 38px; margin: 12px auto 0; color: #ff95cc; }
+    .download-feedback { margin: 16px 0 0; max-width: 560px; font-size: 13px; line-height: 1.55; }
+    .download-feedback:empty { display: none; }
+    .download-retry { font-weight: 600; font-size: 14px; display: inline-block; margin-top: 10px; }
+    .content { background: #fff6fbf7; border-radius: 36px 36px 0 0; position: relative; }
+    .content::before { content: ''; position: absolute; top: 13px; left: 50%; transform: translateX(-50%); height: 4px; width: 56px; border-radius: 10px; background: #e6ccde; }
+    .intro-section { padding-top: 70px; padding-bottom: 52px; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 76px; }
+    .section-label { margin: 0 0 13px; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #aa3278; text-transform: uppercase; }
+    h2 { font: 700 clamp(32px, 3vw, 43px)/1.2 Kalam, cursive; margin: 0 0 20px; letter-spacing: -.025em; }
+    .intro-section p:not(.section-label) { color: var(--muted); margin: 0; }
+    .intro-section strong { color: var(--ink); font-weight: 650; }
+    .roster-title { font: 400 22px/1.4 Kalam, cursive; transform: rotate(-2deg); margin-bottom: 18px; color: #a1437e; }
+    .roster { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; padding-top: 8px; }
+    .person { display: grid; justify-items: center; gap: 9px; min-width: 0; }
+    .person img { width: 61px; height: 72px; object-fit: contain; image-rendering: auto; transition: transform .2s; }
+    .person:hover img { transform: translateY(-7px) rotate(-5deg); }
+    .person span { font-size: 12px; font-weight: 650; }
+    .roster-footnote { margin-top: 22px !important; padding-top: 16px; border-top: 1px dashed #d8b8ce; font-size: 13px; }
+    .features { padding-top: 48px; padding-bottom: 58px; }
+    .feature-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 28px; }
+    .feature-heading h2 { font-size: 35px; margin: 0; }
+    .feature-heading p { max-width: 325px; font-size: 14px; color: var(--muted); margin: 0; }
+    .feature-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+    .feature { border-top: 2px solid #e6bcda; padding-top: 22px; }
+    .feature-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #f7e3f0; color: #b1327f; margin-bottom: 14px; }
+    .feature-icon svg { width: 22px; height: 22px; }
+    .feature h3 { margin: 0 0 9px; font-size: 17px; line-height: 1.35; }
+    .feature p { color: var(--muted); font-size: 14px; margin: 0; line-height: 1.75; }
+    .download-section { padding-bottom: 62px; }
+    .download-panel { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; border-radius: 23px; padding: 38px 44px; background: #f7d8ed; border: 1px solid #efc3e1; position: relative; overflow: hidden; }
+    .download-panel::before { content: ''; position: absolute; width: 340px; height: 340px; right: -200px; top: -170px; border: 50px solid #edc0df; border-radius: 50%; opacity: .7; }
+    .download-panel > * { position: relative; }
+    .download-panel h2 { font-size: 39px; margin: 0 0 10px; }
+    .download-panel p { margin: 0; color: #715067; font-size: 15px; max-width: 390px; }
+    .download-file { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+    .file-title { display: flex; gap: 13px; align-items: center; margin-bottom: 20px; }
+    .zip-icon { border: 1px solid #c174a7; width: 44px; height: 51px; border-radius: 7px; color: #943769; font-size: 12px; font-weight: 800; display: grid; place-items: center; flex-shrink: 0; background: #ffffff55; }
+    .file-title b { display: block; font-size: 15px; overflow-wrap: anywhere; }
+    .file-title small { font-size: 12px; color: #806174; }
+    .download-panel .btn { width: 100%; }
+    .download-panel .download-feedback { margin-top: 15px; font-size: 13px; }
+    progress { width: 100%; height: 6px; margin-top: 20px; border: none; border-radius: 4px; overflow: hidden; accent-color: var(--pink); }
+    progress::-webkit-progress-bar { background: #e7b5d5; border-radius: 4px; }
+    progress::-webkit-progress-value { background: #b51a73; border-radius: 4px; }
+    progress::-moz-progress-bar { background: #b51a73; border-radius: 4px; }
+    .install-section { padding: 70px 0; background: rgba(40, 16, 40, .82); color: #fff; }
+    .install-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 90px; align-items: start; }
+    .install-intro { position: sticky; top: 50px; }
+    .install-intro .section-label { color: #ffaad8; }
+    .install-intro h2 { font-size: 44px; }
+    .install-intro > p:not(.section-label) { color: #e0cadd; font-size: 15px; }
+    .platform-tag { display: inline-block; border: 1px solid #b994b34d; border-radius: 6px; padding: 5px 10px; color: #e5c7dc; font-size: 12px; margin-top: 16px; }
+    .steps { padding: 0; margin: 0; list-style: none; counter-reset: steps; }
+    .step { counter-increment: steps; position: relative; padding: 0 0 29px 59px; }
+    .step:not(:last-child)::after { content: ''; width: 1px; position: absolute; top: 42px; bottom: 8px; left: 18px; background: #c38aad40; }
+    .step::before { content: counter(steps); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 38px; height: 38px; background: #71385d; color: #ffceea; border: 1px solid #c075a355; border-radius: 50%; font: 700 20px Kalam, cursive; }
+    .step h3 { margin: 0 0 9px; padding-top: 5px; font-size: 18px; line-height: 1.5; }
+    .step p { margin: 0; color: #e5cfe0; font-size: 14px; }
+    .step p + p { margin-top: 10px; }
+    .step a { font-weight: 600; color: #ffafd8; }
+    code { font: .9em/1.6 Consolas, 'Courier New', monospace; padding: 2px 5px; border-radius: 4px; background: #ffffff13; color: #fff2fa; overflow-wrap: anywhere; }
+    .keep-files { margin-top: 17px; padding: 14px 17px; border: 1px solid #d88cb942; border-left: 3px solid #e994c7; background: #8c446b24; border-radius: 0 9px 9px 0; }
+    .keep-files strong { display: block; color: #ffdcf0; font-size: 14px; margin-bottom: 5px; }
+    .keep-files p { font-size: 13px; }
+    .install-footnote { margin: 16px 0 0; color: #c7a6bf; font-size: 12px; padding-top: 19px; border-top: 1px solid #b986a62b; }
+    footer { padding: 39px 0 135px; background: #241020; color: #d2b7c9; }
+    .footer-grid { display: flex; align-items: flex-start; justify-content: space-between; gap: 40px; }
+    .footer-copy { max-width: 690px; }
+    .footer-copy p { margin: 0 0 11px; font-size: 12px; line-height: 1.75; }
+    .footer-copy b { font-weight: 600; color: #f3d9ea; }
+    .signature { min-width: 140px; text-align: right; }
+    .signature span { display: block; font-size: 12px; color: #b98faa; }
+    .signature strong { display: block; margin-top: 3px; font: 400 39px/1.5 Kalam, cursive; color: #ff9acf; transform: rotate(-5deg); }
+    .music-dock { position: fixed; right: 24px; bottom: 22px; z-index: 10; display: flex; align-items: center; gap: 13px; border-radius: 15px; border: 1px solid #ead3e4; padding: 12px 16px 12px 12px; background: #fff7fcf7; box-shadow: 0 8px 36px #16091845; color: var(--ink); max-width: calc(100% - 32px); }
+    .music-toggle { display: grid; place-items: center; border: 0; background: #7d285f; color: #fff; width: 43px; height: 43px; border-radius: 50%; flex-shrink: 0; }
+    .music-toggle:hover { background: #a13678; }
+    .music-toggle svg { width: 18px; height: 18px; }
+    .music-info { min-width: 0; }
+    .music-info strong { display: block; font-size: 13px; line-height: 1.35; }
+    .music-info span { display: block; color: #8c6b80; font-size: 11px; line-height: 1.4; margin-top: 3px; }
+    .volume-group { display: flex; align-items: center; gap: 6px; border-left: 1px solid #e6d3e0; padding-left: 12px; margin-left: 2px; }
+    .volume-group svg { width: 16px; height: 16px; color: #986986; }
+    .volume-group input { width: 63px; height: 20px; accent-color: #b13c83; cursor: pointer; }
+    .music-hint { font-size: 12px; color: #caa2bd; margin-top: 16px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    noscript .noscript { background: #fff2d6; padding: 15px; margin: 0; color: #603e18; text-align: center; }
+    @media (min-width: 1700px) { .hero { min-height: 730px; } }
+    @media (max-width: 1100px) {
+      .wrap { width: calc(100% - 64px); }
+      .hero { grid-template-columns: 1.3fr .7fr; min-height: 640px; }
+      .hero-note { width: 180px; font-size: 23px; }
+      .intro-section { gap: 40px; grid-template-columns: 1fr; }
+      .roster { justify-content: flex-start; gap: 32px; }
+      .roster-footnote { max-width: 560px; }
+      .feature-list { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+      .download-panel { gap: 30px; padding: 32px; }
+      .install-layout { gap: 48px; }
+    }
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 24px; }
+      .wrap { width: calc(100% - 40px); }
+      .ambient { background-position: 64% center; }
+      .masthead::before { background: linear-gradient(90deg, #210c22e8, #2d1032b8 72%, #2d103275), linear-gradient(0deg, #35172f, transparent 70%); }
+      .site-nav { padding-block: 20px; gap: 12px; }
+      .brand-symbol { width: 32px; height: 34px; }
+      .brand { gap: 9px; }
+      .brand b { font-size: 12px; }
+      .brand small { font-size: 10px; }
+      .nav-links { gap: 0; }
+      .nav-links a { display: none; }
+      .nav-links a.nav-download { display: inline-flex; font-size: 12px; padding: 7px 12px; }
+      .hero { display: block; min-height: auto; padding-top: 48px; padding-bottom: 47px; }
+      .eyebrow { font-size: 11px; margin-bottom: 23px; gap: 8px; }
+      h1 { font-size: clamp(44px, 10.7vw, 66px); }
+      .english-title { font-size: 10px; margin-bottom: 22px; }
+      .hero-text { font-size: 16px; max-width: 430px; }
+      .hero-note { display: none; }
+      .actions { gap: 13px; }
+      .btn { min-height: 51px; padding: 12px 20px; font-size: 15px; }
+      .hero-meta { max-width: 325px; font-size: 11px; }
+      .hero-meta span { margin-inline: 6px; }
+      .content { border-radius: 24px 24px 0 0; }
+      .intro-section { padding-top: 49px; padding-bottom: 36px; gap: 27px; }
+      .intro-section h2 { font-size: 34px; }
+      .roster-title { font-size: 20px; }
+      .roster { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; }
+      .person img { width: 100%; max-width: 56px; height: 65px; }
+      .person span { font-size: 10px; }
+      .roster-footnote { font-size: 12px; }
+      .features { padding-top: 35px; padding-bottom: 39px; }
+      .feature-heading { display: block; margin-bottom: 26px; }
+      .feature-heading h2 { font-size: 31px; margin-bottom: 12px; }
+      .feature-heading p { max-width: none; }
+      .feature-list { gap: 25px 22px; }
+      .feature h3 { font-size: 16px; }
+      .feature p { font-size: 13px; }
+      .download-section { padding-bottom: 40px; }
+      .download-panel { padding: 27px 24px; grid-template-columns: 1fr; gap: 24px; border-radius: 17px; }
+      .download-panel h2 { font-size: 33px; }
+      .file-title b { font-size: 13px; }
+      .file-title small { font-size: 11px; }
+      .file-title { gap: 10px; }
+      .download-file { align-items: stretch; }
+      .install-section { padding: 43px 0; }
+      .install-layout { grid-template-columns: 1fr; gap: 28px; }
+      .install-intro { position: static; }
+      .install-intro h2 { font-size: 36px; }
+      .platform-tag { margin-top: 7px; }
+      .step { padding-left: 51px; }
+      .step h3 { font-size: 17px; }
+      .step p { font-size: 14px; }
+      .keep-files { padding: 12px; }
+      .footer-grid { flex-direction: column; gap: 19px; }
+      .signature { align-self: flex-end; }
+      footer { padding-bottom: 130px; }
+      .music-dock { right: 12px; bottom: 12px; gap: 10px; padding: 10px 12px 10px 10px; max-width: calc(100% - 24px); }
+      .music-toggle { width: 39px; height: 39px; }
+      .music-info strong { font-size: 12px; }
+      .music-info span { font-size: 10px; }
+      .volume-group { padding-left: 9px; }
+      .volume-group input { width: 47px; }
+    }
+    @media (max-width: 360px) {
+      .wrap { width: calc(100% - 32px); }
+      .actions .btn { width: 100%; }
+      .feature-list { grid-template-columns: 1fr; }
+      .music-info { max-width: 155px; }
+      .volume-group svg { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+    @media print { .ambient, .music-dock, .hero-note, .nav-links, .btn, audio { display: none; } body, .content, .install-section, footer { background: white; color: black; } .masthead::before { display: none; } .masthead, .hero-text, .hero-text strong, .hero-meta, .english-title, .eyebrow, .install-intro > p, .step p, .step h3, .footer-copy p, code { color: black !important; } .hero { min-height: auto; } .wrap { width: 100%; } .install-intro { position: static; } }
+
+    .feature p, .feature-heading p, .download-panel p, .step p, .install-intro > p:not(.section-label) { font-size: 16px; }
+    .keep-files p { font-size: 14px; }
+    .music-info strong { font-size: 14px; }
+    .music-info span { font-size: 12px; }
+    .person span { font-size: 13px; }
+    @media (max-width: 700px) { .person span { font-size: 11px; } .music-info strong { font-size: 13px; } .music-info span { font-size: 11px; } }
+  
+  .support-section{padding:42px 0 30px}
+  .support-card{max-width:980px;margin:0 auto;border:1px solid rgba(255,201,231,.35);border-radius:26px;padding:clamp(24px,5vw,46px);background:linear-gradient(130deg,rgba(97,38,86,.88),rgba(40,20,45,.93));box-shadow:0 20px 60px rgba(27,8,31,.27)}
+  .support-card h2{margin:0 0 14px;font-size:clamp(29px,4.2vw,48px);line-height:1.13;color:#fff}
+  .support-card p{max-width:670px;line-height:1.65;color:#fce0f1}
+  .support-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:24px}
+  .support-link{background:#ff77ba;color:#2e102d;border:0;border-radius:100px;padding:15px 26px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;box-shadow:0 12px 30px rgba(230,85,157,.19)}
+  .support-link:hover{background:#ffc0e0;color:#2e102d}
+  .support-skip{color:#fff;text-decoration:underline;text-underline-offset:4px;padding:12px 8px}
+  .support-note{font-size:.88rem;opacity:.85}
+</style>
+</head>
+<body>
+  <a class="skip" href="#o-modzie">Przejdź do opisu moda</a>
+  <div class="ambient" aria-hidden="true"></div>
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 5v9l9 5 9-5V8M12 13v9M7.5 5.5l9 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="m15 4 5 5M3 21l5-1 13-13a2.1 2.1 0 0 0-5-5L3 15v6ZM3 15l5 5M13 21h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21S2 15 2 8a5 5 0 0 1 10-1A5 5 0 0 1 22 8c0 7-10 13-10 13Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-5 2 1-5a9 9 0 1 1 17-5ZM8 10h8m-8 4h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M11 4 6 8H2v8h4l5 4V4Zm4 4c3 2 3 6 0 8m3-11c5 4 5 10 0 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <noscript><p class="noscript">Pobieranie moda działa także bez JavaScript. Muzyka w tle wymaga włączonej obsługi skryptów.</p></noscript>
+  <main>
+  <div class="masthead" id="start">
+    <header class="wrap site-nav">
+      <a class="brand" href="#start" aria-label="Szympans Studio — początek strony">
+        <span class="brand-symbol"><svg aria-hidden="true"><use href="#i-book"/></svg></span>
+        <span><b>SZYMPANS STUDIO</b><small>Trochę poezji. Trochę chaosu.</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Nawigacja główna">
+        <a href="#o-modzie">O modzie</a><a href="#wsparcie">Postaw kawę</a><a href="#instalacja">Instalacja</a><a href="#pobierz" class="nav-download">Pobierz moda</a>
+      </nav>
+    </header>
+      <section class="wrap hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow"><span class="line" aria-hidden="true"></span> Fanowski crossover DDLC <span class="version-tag">v1.6</span></p>
+          <h1 id="page-title">Chłopaki<br>z Klubu<br><em>Literackiego.</em></h1>
+          <p class="english-title">Trailer Park Literature Club</p>
+          <p class="hero-text"><strong>Wiersze, przyjaźń i kompletnie nowa ekipa.</strong><br>Ricky, Lucian i Bubbles wpadają do Klubu Literackiego. Co z tego wyniknie? To już odkryjesz sam.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/Trailer%20Park%20Literature%20Club%20-%20MOD.zip" download="Trailer Park Literature Club - MOD.zip"><svg aria-hidden="true"><use href="#i-box"/></svg><span data-download-label>Pobierz moda</span></a>
+            <a class="btn btn-quiet" href="#wsparcie">☕ Postaw kawę (opcjonalnie)</a>
+          </div>
+          <p class="hero-meta">Pełna paczka v1.6 <span>·</span> ZIP 72,3 MB <span>·</span> PL / EN</p>
+        </div>
+        <p class="hero-note">Ten sam klub.<br><span>Zupełnie inne towarzystwo.</span><svg aria-hidden="true"><use href="#i-heart"/></svg></p>
+      </section>
+  </div>
+  <div class="content">
+    <section class="wrap intro-section" id="o-modzie" aria-labelledby="about-title">
+      <div>
+        <p class="section-label">O modzie · bez spoilerów</p>
+        <h2 id="about-title">Ten klub ma<br>nowy skład.</h2>
+        <p>Świat <strong>Doki Doki Literature Club!</strong> spotyka humor <strong>Chłopaków z baraków</strong>. Monika, Sayori, Natsuki i Yuri poznają gości, którzy do szkolnego klubu wnoszą własny styl, pomysły i niemało zamieszania.</p>
+        <p style="margin-top:16px">To fanowska historia z nowymi rozmowami, miejscami i indywidualnymi scenami. Piszesz wiersze, poznajesz bohaterów i sprawdzasz, dokąd zaprowadzą Cię Twoje wybory.</p>
+      </div>
+      <div>
+        <div class="roster-title">Z kim napiszesz swoją historię?</div>
+        <div class="roster" aria-label="Sześć ścieżek postaci">
+          <div class="person"><img src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-05.png" width="61" height="72" alt="Chibi Sayori"><span>Sayori</span></div>
+          <div class="person"><img src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-06.png" width="61" height="72" alt="Chibi Natsuki"><span>Natsuki</span></div>
+          <div class="person"><img src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-07.png" width="61" height="72" alt="Chibi Yuri"><span>Yuri</span></div>
+          <div class="person"><img src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-08.png" width="61" height="72" alt="Chibi Ricky’ego"><span>Ricky</span></div>
+          <div class="person"><img src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-09.png" width="61" height="72" alt="Chibi Luciana"><span>Lucian</span></div>
+          <div class="person"><img src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-10.png" width="61" height="72" alt="Chibi Bubblesa"><span>Bubbles</span></div>
+        </div>
+        <p class="roster-footnote"><strong>Sześć ścieżek postaci.</strong> A Monika? Oczywiście też jest w klubie i bierze udział we wspólnych rozmowach oraz wymianie wierszy.</p>
+      </div>
+    </section>
+    <section class="wrap features" aria-labelledby="features-title">
+      <div class="feature-heading"><h2 id="features-title">Nie tylko kolejny wiersz.</h2><p>Nowa historia w znajomej formie.<br>Najciekawsze zostawiamy do odkrycia w grze.</p></div>
+      <div class="feature-list">
+        <article class="feature"><span class="feature-icon"><svg aria-hidden="true"><use href="#i-book"/></svg></span><h3>Trzy dni w klubie</h3><p>Rozbudowane rozmowy, narracja głównego bohatera i osobne sceny z członkami ekipy. Każdy ma tu coś do powiedzenia.</p></article>
+        <article class="feature"><span class="feature-icon"><svg aria-hidden="true"><use href="#i-pencil"/></svg></span><h3>Trzy własne wiersze</h3><p>Wybieraj słowa w znajomej minigrze z sześcioma chibi. Twoje wiersze wpływają na to, jak rozwija się historia.</p></article>
+        <article class="feature"><span class="feature-icon"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Powody, by wrócić</h3><p>Różne ścieżki, nowe miejsca, dodatkowi bohaterowie i osiągnięcia do odblokowania. Nie wszystko zobaczysz za pierwszym razem.</p></article>
+        <article class="feature"><span class="feature-icon"><svg aria-hidden="true"><use href="#i-globe"/></svg></span><h3>Graj po swojemu</h3><p>Polski lub angielski, zapisywanie i wczytywanie postępu — również przy wierszach. Pomijanie obejmuje przeczytane kwestie.</p></article>
+      </div>
+    </section>
+  
+  <section class="wrap support-section" id="wsparcie" aria-labelledby="support-title">
+    <div class="support-card">
+      <p class="section-label">Dobrowolne wsparcie twórcy</p>
+      <h2 id="support-title">☕ Postaw Szympansowi kawę</h2>
+      <p>Jeśli chcesz wesprzeć moją dalszą twórczość, możesz dobrowolnie postawić mi kawę przez Suppi. Na stronie operatora wybierzesz kwotę i metodę płatności, w tym BLIK. Wsparcie nie jest wymagane, żeby pobrać i uruchomić moda.</p>
+      <div class="support-actions">
+        <a class="support-link" href="https://suppi.pl/szympans3267" target="_blank" rel="noopener noreferrer" aria-label="Przejdź do profilu Szympans w Suppi i wybierz kwotę wsparcia">☕ Wybierz kwotę na Suppi</a>
+        <a class="support-skip" href="#pobierz">Nie, dziękuję — pobieram za darmo</a>
+      </div>
+      <p class="support-note">Wpłaty od 1 zł, jeżeli formularz Suppi udostępnia taką kwotę. Nasza strona nie pobiera ani nie przechowuje kodów BLIK, danych karty czy numeru rachunku. Płatność realizuje zewnętrzny operator Suppi.</p>
+    </div>
+  </section>
+  <section class="wrap download-section" id="pobierz" aria-labelledby="download-title">
+      <div class="download-panel">
+        <div><p class="section-label" style="margin-bottom:13px">Dołącz do klubu</p><h2 id="download-title">Twoje miejsce<br>już czeka.</h2><p>Cały mod pobierzesz za darmo, bez wpłacania pieniędzy. Rozpakuj paczkę ZIP i zainstaluj zgodnie z instrukcją poniżej.</p></div>
+        <div class="download-file">
+          <div class="file-title"><span class="zip-icon" aria-hidden="true">ZIP</span><div><b>Trailer Park Literature Club - MOD.zip</b><small>v1.6 · 72,3 MB · wymaga klasycznego DDLC</small></div></div>
+          <a class="btn btn-primary" href="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/Trailer%20Park%20Literature%20Club%20-%20MOD.zip" download="Trailer Park Literature Club - MOD.zip"><svg aria-hidden="true"><use href="#i-box"/></svg><span data-download-label>Pobierz moda</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="install-section" id="instalacja" aria-labelledby="install-title">
+    <div class="wrap install-layout">
+      <div class="install-intro"><p class="section-label">Instalacja krok po kroku</p><h2 id="install-title">Chwila przygotowań.<br>I jesteś w klubie.</h2><p>Potrzebujesz klasycznego <strong>DDLC 1.1.1</strong>. Najwygodniej przygotować osobną, czystą kopię gry.</p><span class="platform-tag">Instrukcja dla Windows</span><p class="music-hint">Muzykę możesz zatrzymać lub ściszyć w odtwarzaczu na dole strony.</p></div>
+      <div>
+        <ol class="steps">
+          <li class="step"><h3>Przygotuj podstawową grę</h3><p>Pobierz klasyczne, bezpłatne DDLC z <a href="https://teamsalvato.itch.io/ddlc" target="_blank" rel="noopener noreferrer">oficjalnej strony Team Salvato</a> albo użyj swojej klasycznej wersji ze Steama. Zamknij grę przed kopiowaniem plików.</p><p><strong>DDLC Plus nie jest obsługiwane.</strong> Podstawowa gra nie znajduje się w ZIP-ie z modem.</p></li>
+          <li class="step"><h3>Pobierz i rozpakuj moda</h3><p>Kliknij „Pobierz moda” na tej stronie. Rozpakuj zapisany ZIP, a następnie otwórz folder <code>Trailer Park Literature Club - MOD</code>.</p></li>
+          <li class="step"><h3>Skopiuj folder game do DDLC</h3><p>Folder <code>game</code> z paczki wklej do katalogu oryginalnego DDLC — tego, w którym znajduje się <code>DDLC.exe</code>. <strong>Połącz foldery i zastąp pliki o tych samych nazwach.</strong> Pliki moda powinny trafić do istniejącego folderu <code>game</code>, bez dodatkowego zagnieżdżenia.</p><div class="keep-files"><strong>Zostaw oryginalne archiwa gry</strong><p>Nie usuwaj <code>scripts.rpa</code>, <code>images.rpa</code> ani <code>audio.rpa</code>. Ten mod ich potrzebuje.</p></div></li>
+          <li class="step"><h3>Uruchom i wybierz język</h3><p>Otwórz <code>DDLC.exe</code> albo uruchom zmodyfikowaną instalację przez Steam. Wybierz <strong>Polski / English</strong> i rozpocznij nową grę. Nie musisz instalować osobnego Ren’Py.</p></li>
+        </ol>
+        <p class="install-footnote">Paczka v1.6 jest kompletna — wcześniejsze ZIP-y nie są potrzebne. Przy aktualizacji zastąp stare pliki moda; rozpoczęcie nowej gry jest najpewniejszym sposobem poznania całej historii. Instrukcja opiera się na README dołączonym do paczki.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer>
+    <div class="wrap footer-grid">
+      <div class="footer-copy">
+        <p><b>Nieoficjalny projekt fanowski.</b> DDLC należy do Team Salvato, a postacie Trailer Park Boys do ich właścicieli. Mod nie jest oficjalnym produktem tych twórców.</p>
+        <p><b>Dla dorosłych odbiorców:</b> wulgarny humor i trudne tematy. Przed rozgrywką zalecana jest znajomość oryginalnego DDLC oraz Chłopaków z baraków.</p>
+        <p>Muzyka w tle: <b>„Doki Doki Forever” — OR3O ft. rachie, Chi-chi, Kathy-chan</b>, z dołączonej paczki moda. Grafika tła i chibi również pochodzą z paczki. Szczegółowe autorstwo zasobów opisano w jej dokumentacji.</p>
+      </div>
+      <div class="signature"><span>Stworzone przez</span><strong>Szympans</strong></div>
+    </div>
+  </footer>
+  <aside class="music-dock" aria-label="Muzyka w tle">
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Włącz muzykę" aria-pressed="false">
+      <svg id="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m8 4 13 8L8 20Z"/></svg>
+      <svg id="pause-icon" viewBox="0 0 24 24" aria-hidden="true" hidden><path fill="currentColor" d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
+    </button>
+    <div class="music-info"><strong>Doki Doki Forever</strong><span id="music-status" role="status">Muzyka z naszego moda</span></div>
+    <label class="volume-group"><svg aria-hidden="true"><use href="#i-speaker"/></svg><span class="sr-only">Głośność muzyki</span><input id="volume" type="range" min="0" max="100" step="1" value="25" aria-valuetext="25 procent"></label>
+  </aside>
+  <audio id="background-music" loop autoplay preload="auto" src="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/assets/asset-11.mp3"></audio>
+  <script>
+    (() => {
+      'use strict';
+      const audio = document.getElementById('background-music');
+      const toggle = document.getElementById('music-toggle');
+      const status = document.getElementById('music-status');
+      const volume = document.getElementById('volume');
+      let userPaused = false;
+      let pending = false;
+      audio.volume = .25;
+      function syncMusic() {
+        const playing = !audio.paused;
+        toggle.setAttribute('aria-pressed', String(playing));
+        toggle.setAttribute('aria-label', playing ? 'Zatrzymaj muzykę' : 'Włącz muzykę');
+        document.getElementById('play-icon').toggleAttribute('hidden', playing);
+        document.getElementById('pause-icon').toggleAttribute('hidden', !playing);
+        if (playing) status.textContent = audio.volume === 0 ? 'Gra w tle · wyciszona' : 'Gra w tle · zapętlona';
+        else if (userPaused) status.textContent = 'Muzyka zatrzymana';
+      }
+      async function startMusic() {
+        if (pending || userPaused || !audio.paused) return;
+        pending = true;
+        try { await audio.play(); syncMusic(); }
+        catch (error) {
+          if (error.name === 'NotAllowedError') status.textContent = 'Kliknij na stronie, aby włączyć';
+          else if (error.name !== 'AbortError') status.textContent = 'Naciśnij przycisk odtwarzania';
+        } finally { pending = false; }
+      }
+      toggle.addEventListener('click', () => {
+        if (!audio.paused) { userPaused = true; audio.pause(); syncMusic(); }
+        else { userPaused = false; startMusic(); }
+      });
+      function userGesture(event) {
+        if (event.target instanceof Element && event.target.closest('.music-dock')) return;
+        if (event.type === 'keydown' && (event.ctrlKey || event.altKey || event.metaKey || event.key === 'Tab')) return;
+        startMusic();
+      }
+      document.addEventListener('pointerdown', userGesture, { passive: true });
+      document.addEventListener('keydown', userGesture);
+      audio.addEventListener('play', syncMusic);
+      audio.addEventListener('pause', syncMusic);
+      audio.addEventListener('volumechange', syncMusic);
+      audio.addEventListener('error', () => { status.textContent = 'Nie udało się odtworzyć muzyki'; });
+      volume.addEventListener('input', () => {
+        audio.volume = Number(volume.value) / 100;
+        volume.setAttribute('aria-valuetext', volume.value + ' procent');
+        syncMusic();
+      });
+      startMusic();
+    })();
+  </script>
+
+<!-- Font license, retained with embedded Kalam web fonts. -->
+  <script type="text/plain" id="font-license">Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com).
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script>
+  <!-- Download references the existing public file host. -->
+  </body>
+</html>
