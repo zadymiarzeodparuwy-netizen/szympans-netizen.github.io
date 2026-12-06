@@ -7,9 +7,6 @@ permissions:
   contents: read
   pages: write
   id-token: write
-concurrency:
-  group: github-pages
-  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -17,39 +14,37 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout website
+      - name: Checkout site
         uses: actions/checkout@v4
-      - name: Restore original mod and artwork
-        env:
-          SOURCE_URL: https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/
+      - name: Download original mod and artwork
         run: |
           python - <<'PY'
-          import base64, hashlib, os, pathlib, re, urllib.request
-          url = os.environ["SOURCE_URL"]
-          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (SzympansStudioBuild/1.0)"})
-          with urllib.request.urlopen(req, timeout=180) as response:
-              html = response.read().decode("utf-8")
-          mime_to_ext = {"image/png": "png", "font/woff": "woff", "image/jpeg": "jpg", "audio/mpeg": "mp3"}
-          matches = re.findall(r'data:(image/png|font/woff|image/jpeg|audio/mpeg);base64,([A-Za-z0-9+/=]+)', html)
-          assert len(matches) == 11, f"Expected 11 assets, got {len(matches)}"
-          folder = pathlib.Path("assets")
-          folder.mkdir(exist_ok=True)
-          for number, (mime, encoded) in enumerate(matches, start=1):
-              target = folder / f"asset-{number:02d}.{mime_to_ext[mime]}"
-              target.write_bytes(base64.b64decode(encoded))
-              print("Restored:", target, target.stat().st_size)
-          parts = re.findall(r'<script type="application/octet-stream" data-zip-chunk>([A-Za-z0-9+/=]+)</script>', html)
-          assert len(parts) >= 1, "Could not locate full mod ZIP"
-          archive = b"".join(base64.b64decode(part) for part in parts)
-          expected = "84a620b2a5f377668bd46131b62b5c9e9e7530e4f297d0386fe79b70ea23097d"
-          digest = hashlib.sha256(archive).hexdigest()
-          assert digest == expected, f"Mod ZIP hash mismatch: {digest}"
-          pathlib.Path("Trailer Park Literature Club - MOD.zip").write_bytes(archive)
+          import hashlib, pathlib, urllib.request, urllib.parse
+          root="https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site/"
+          assets=["asset-01.png","asset-02.woff","asset-03.woff","asset-04.jpg","asset-05.png","asset-06.png","asset-07.png","asset-08.png","asset-09.png","asset-10.png","asset-11.mp3"]
+          out=pathlib.Path("assets"); out.mkdir(exist_ok=True)
+          def fetch(relative, target):
+              url=root+urllib.parse.quote(relative)
+              req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+              with urllib.request.urlopen(req,timeout=180) as r:
+                  data=r.read()
+                  print("Fetched",relative, r.status, len(data),r.headers.get("content-type"),flush=True)
+              target.write_bytes(data)
+          for asset in assets:
+              fetch("assets/"+asset, out/asset)
+          name="Trailer Park Literature Club - MOD.zip"
+          fetch(name,pathlib.Path(name))
+          check=hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()
+          assert check=="84a620b2a5f377668bd46131b62b5c9e9e7530e4f297d0386fe79b70ea23097d",check
+          html=pathlib.Path("index.html")
+          old=root
+          html.write_text(html.read_text().replace(old,""),encoding="utf-8")
           pathlib.Path(".nojekyll").touch()
-          print("Archive ready:", len(archive), "bytes. SHA256:", digest)
           PY
-      - name: Set up Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
