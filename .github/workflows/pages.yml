@@ -1,0 +1,81 @@
+name: Publish Szympans Studio website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare website and self-hosted media
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess
+          from urllib.parse import quote
+
+          site = Path('_site')
+          assets = site / 'assets'
+          assets.mkdir(parents=True, exist_ok=True)
+          html = Path('index.html').read_text(encoding='utf-8')
+          base = 'https://chlopaki-z-klubu-literackiego-szympans.przestrze-ro-4018.chatgpt.site'
+          names = ['asset-01.png', 'asset-02.woff', 'asset-03.woff', 'asset-04.jpg',
+                   'asset-05.png', 'asset-06.png', 'asset-07.png', 'asset-08.png',
+                   'asset-09.png', 'asset-10.png', 'asset-11.mp3']
+          for name in names:
+              url = base + '/assets/' + name
+              target = assets / name
+              proc = subprocess.run(
+                  ['curl', '--fail', '--location', '--retry', '3', '--connect-timeout', '20',
+                   '--max-time', '180', '--silent', '--show-error', url, '--output', str(target)],
+                  check=False)
+              if proc.returncode == 0 and target.exists() and target.stat().st_size:
+                  html = html.replace(url, 'assets/' + name)
+                  print('Downloaded:', name, target.stat().st_size)
+              else:
+                  target.unlink(missing_ok=True)
+                  print('Asset unavailable, using existing remote source:', name)
+          zipname = 'Trailer Park Literature Club - MOD.zip'
+          zipurl = base + '/' + quote(zipname)
+          target = site / zipname
+          proc = subprocess.run(
+              ['curl', '--fail', '--location', '--retry', '3', '--connect-timeout', '20',
+               '--max-time', '600', '--silent', '--show-error', zipurl, '--output', str(target)],
+              check=False)
+          if proc.returncode == 0 and target.exists() and target.stat().st_size > 1000000:
+              html = html.replace(zipurl, quote(zipname))
+              print('Downloaded MOD ZIP:', target.stat().st_size)
+          else:
+              target.unlink(missing_ok=True)
+              print('Download source unavailable; leaving existing remote download link')
+          html = html.replace('content="assets/asset-04.jpg"', 'content="https://zadymiarzeodparuwy-netizen.github.io/szympans-netizen.github.io/assets/asset-04.jpg"')
+          (site / 'index.html').write_text(html, encoding='utf-8')
+          (site / '.nojekyll').write_text('', encoding='utf-8')
+          PY
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
